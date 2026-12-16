@@ -1,0 +1,33 @@
+#include "char_stack.h"
+
+CharStack::~CharStack() {
+    while (top_ != nullptr) {
+        Node* node_to_delete = top_;
+        top_ = top_->next;
+        delete node_to_delete;
+    }
+}
+
+void CharStack::push(char value) {
+    // TODO: Lägg värdet överst i den länkade stacken
+    (void)value;
+}
+
+bool CharStack::pop(char& result) {
+    // TODO: Hämta och ta bort värdet överst i stacken
+    // Lämna resultatparametern oförändrad om stacken är tom
+    (void)result;
+    return false;
+}
+
+bool CharStack::peek(char& result) const {
+    // TODO: Läs värdet överst utan att ta bort det
+    // Lämna resultatparametern oförändrad om stacken är tom
+    (void)result;
+    return false;
+}
+
+bool CharStack::empty() const {
+    // TODO: Returnera true endast när stacken är tom
+    return true;
+}
