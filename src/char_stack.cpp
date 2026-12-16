@@ -10,7 +10,8 @@ CharStack::~CharStack() {
 
 void CharStack::push(char value) {
     // TODO: Lägg värdet överst i den länkade stacken
-    (void)value;
+    Node* new_node = new Node{value, top_};
+    top_ = new_node;
 }
 
 bool CharStack::pop(char& result) {
