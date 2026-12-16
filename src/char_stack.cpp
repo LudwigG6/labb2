@@ -31,8 +31,13 @@ bool CharStack::pop(char& result) {
 bool CharStack::peek(char& result) const {
     // TODO: Läs värdet överst utan att ta bort det
     // Lämna resultatparametern oförändrad om stacken är tom
-    (void)result;
+    if (top_ == nullptr) {
     return false;
+
+    }
+
+    result = top_->value;
+    return true;
 }
 
 bool CharStack::empty() const {
