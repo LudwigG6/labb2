@@ -17,8 +17,15 @@ void CharStack::push(char value) {
 bool CharStack::pop(char& result) {
     // TODO: Hämta och ta bort värdet överst i stacken
     // Lämna resultatparametern oförändrad om stacken är tom
-    (void)result;
-    return false;
+    if (top_ == nullptr) {
+        return false;
+    }
+
+    Node* node_to_delete = top_;
+    result = top_->value;
+    top_ = top_->next;
+    delete node_to_delete;
+    return true;
 }
 
 bool CharStack::peek(char& result) const {
