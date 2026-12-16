@@ -10,8 +10,7 @@ PrintQueue::~PrintQueue() {
 }
 
 void PrintQueue::enqueue(const PrintJob& job) {
-    printf("TEST");
-    printf("TEST");
+        
     (void)job;
 }
 
