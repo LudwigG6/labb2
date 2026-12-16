@@ -73,3 +73,5 @@ Stacken och kön har var sin given nodtyp. Använd principerna från den obligat
 1. Implementera en avgränsad TODO-del i taget och kör berörda tester efter varje ändring
 
 Testerna är avsiktligt underkända innan TODO-delarna är implementerade.
+
+## ..
