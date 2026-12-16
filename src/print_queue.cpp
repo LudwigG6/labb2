@@ -1,4 +1,5 @@
 #include "print_queue.h"
+#include <stdio.h>
 
 PrintQueue::~PrintQueue() {
     while (first_ != nullptr) {
@@ -9,7 +10,7 @@ PrintQueue::~PrintQueue() {
 }
 
 void PrintQueue::enqueue(const PrintJob& job) {
-    // TODO: Lägg jobbet sist i den länkade kön
+        
     (void)job;
 }
 
