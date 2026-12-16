@@ -42,5 +42,6 @@ bool CharStack::peek(char& result) const {
 
 bool CharStack::empty() const {
     // TODO: Returnera true endast när stacken är tom
-    return true;
+
+    return top_ == nullptr;
 }
